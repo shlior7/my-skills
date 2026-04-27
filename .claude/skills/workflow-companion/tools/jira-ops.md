@@ -65,3 +65,9 @@ Use `mcp__jira__jira__bulk-move-issues` for batch status changes.
 1. Get board ID: `mcp__jira__jira__get-all-boards` filtered by project AIRD
 2. Get active sprint: `mcp__jira__jira__get-board-sprints` with state=active
 3. Move issues: `mcp__jira__jira__move-issues-to-sprint`
+
+## General Rules
+
+1. initatives are checkpoints
+2. epics are sometime named scopes
+3. sprints are weekly or bi weekly
